@@ -1,0 +1,8 @@
+displayName: traefik-modsec
+type: middleware
+import: github.com/gitarns/traefik-modsec-plugin
+basePkg: modsec # the package name (Traefik would otherwise expect traefik_modsec_plugin)
+summary: Inspect requests with the OWASP Core Rule Set through the traefik-modsec service.
+testData:
+  serviceUrl: http://traefik-modsec.waf.svc:8080
+  failMode: open
